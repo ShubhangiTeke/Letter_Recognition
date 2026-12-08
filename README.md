@@ -1,4 +1,4 @@
-# 🤟 ASL Alphabet Recognition Using Computer Vision
+# ASL Alphabet Recognition Using Computer Vision
 
 ## 📌 Project Overview
 
